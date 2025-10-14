@@ -14,22 +14,22 @@
             app:destination="@id/navigation_verificar" />
     </fragment>
     <fragment
-        android:id="@+id/splash"
+        android:id="@+id/navigation_splash"
         android:name="pe.edu.senati.apkcavoscafes501.ui.Splash"
         android:label="fragment_splash"
         tools:layout="@layout/fragment_splash" >
         <action
             android:id="@+id/action_splash_to_login"
-            app:destination="@id/login" />
+            app:destination="@id/navigation_login" />
     </fragment>
     <fragment
-        android:id="@+id/login"
+        android:id="@+id/navigation_login"
         android:name="pe.edu.senati.apkcavoscafes501.ui.Login"
         android:label="fragment_login"
         tools:layout="@layout/fragment_login" >
         <action
             android:id="@+id/action_login_to_inicio"
-            app:destination="@id/inicio" />
+            app:destination="@id/navigation_inicio" />
     </fragment>
     <fragment
         android:id="@+id/navigation_verificar"
@@ -37,31 +37,31 @@
         android:label="fragment_verificar"
         tools:layout="@layout/fragment_verificar" />
     <fragment
-        android:id="@+id/inicio"
+        android:id="@+id/navigation_inicio"
         android:name="pe.edu.senati.apkcavoscafes501.ui.Inicio"
         android:label="fragment_inicio"
         tools:layout="@layout/fragment_inicio" >
         <action
             android:id="@+id/action_inicio_to_menu"
-            app:destination="@id/menu" />
+            app:destination="@id/navigation_menu" />
         <action
             android:id="@+id/action_inicio_to_favoritos"
-            app:destination="@id/favoritos" />
+            app:destination="@id/navigation_favoritos" />
         <action
             android:id="@+id/action_inicio_to_navigation_carrito"
             app:destination="@id/navigation_carrito" />
     </fragment>
     <fragment
-        android:id="@+id/menu"
+        android:id="@+id/navigation_menu"
         android:name="pe.edu.senati.apkcavoscafes501.ui.Menu"
-        android:label="fragment_menu"
-        tools:layout="@layout/fragment_menu" >
+        android:label="navigation_fragment_menu"
+        tools:layout="@layout/fragment_menu">
         <action
             android:id="@+id/action_menu_to_pedidoSeleccionar"
-            app:destination="@id/pedidoSeleccionar" />
+            app:destination="@id/navigation_pedidoSeleccionar" />
     </fragment>
     <fragment
-        android:id="@+id/favoritos"
+        android:id="@+id/navigation_favoritos"
         android:name="pe.edu.senati.apkcavoscafes501.ui.Favoritos"
         android:label="fragment_favoritos"
         tools:layout="@layout/fragment_favoritos" />
@@ -71,13 +71,13 @@
         android:label="fragment_perfil"
         tools:layout="@layout/fragment_perfil" />
     <fragment
-        android:id="@+id/pedidoSeleccionar"
+        android:id="@+id/navigation_pedidoSeleccionar"
         android:name="pe.edu.senati.apkcavoscafes501.ui.PedidoSeleccionar"
         android:label="fragment_pedido_seleccionar"
         tools:layout="@layout/fragment_pedido_seleccionar" >
         <action
             android:id="@+id/action_pedidoSeleccionar_to_pedidoPersonalizar"
-            app:destination="@id/pedidoPersonalizar" />
+            app:destination="@id/navigation_pedidoPersonalizar" />
     </fragment>
     <fragment
         android:id="@+id/navigation_carrito"
@@ -89,7 +89,7 @@
             app:destination="@id/navigation_perfil" />
     </fragment>
     <fragment
-        android:id="@+id/pedidoPersonalizar"
+        android:id="@+id/navigation_pedidoPersonalizar"
         android:name="pe.edu.senati.apkcavoscafes501.ui.PedidoPersonalizar"
         android:label="fragment_pedido_personalizar"
         tools:layout="@layout/fragment_pedido_personalizar" />
