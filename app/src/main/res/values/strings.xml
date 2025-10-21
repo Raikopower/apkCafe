@@ -10,4 +10,17 @@
     <string name="favoritos">Favoritos</string>
     <string name="perfil">Perfil</string>
     <string name="carrito">Carrito</string>
+    <string name="empezar">Empezar</string>
+    <string name="header_login">Vamos a iniciar sesion</string>
+    <string name="iniciar_sesion">Iniciar Sesion</string>
+    <string name="registrar">Registrar</string>
+    <string name="correo">Correo</string>
+    <string name="passwordd">Passwordd</string>
+    <string name="olvidastes_tu_clave">¿Olvidastes tu clave?</string>
+    <string name="description">description</string>
+    <string name="registrate_ahora">¡Registrate ahora!</string>
+    <string name="no_tienes_una_cuenta">¿No tienes una cuenta?</string>
+    <string name="nombres">nombres</string>
+    <string name="confirm_password">Confirmar Constraseña</string>
+    <string name="registrarse">Registrarse</string>
 </resources>
